@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /access.html
+Disallow: /before.html
+Disallow: /index-old.html
+Disallow: /index-new.html.bak
+
+Sitemap: https://hana-kwon.github.io/sitemap.xml
