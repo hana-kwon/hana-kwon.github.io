@@ -190,6 +190,7 @@ h3 a.fac{color:inherit;text-decoration:underline;text-decoration-thickness:1px;t
 .rows a{color:var(--wine)}
 @media (max-width:520px){.rw{grid-template-columns:minmax(0,1fr)}.rw dt{margin-bottom:2px}}
 .ritem h3{margin:0;font-weight:500;font-size:1.34rem;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+section[aria-labelledby="rs4"] .ritem h3{font-size:1.1rem;line-height:1.3}
 .ritem .sum{margin:12px 0 0;font-size:.98rem;line-height:1.68}
 .ritem .det{margin:12px 0 0;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;line-height:1.7;color:var(--faint)}
 .ritem .det b{font-weight:500;color:var(--soft);letter-spacing:.12em;text-transform:uppercase;margin-right:6px}
@@ -385,7 +386,7 @@ h3 a.fac{color:inherit;text-decoration:underline;text-decoration-thickness:1px;t
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hxs{--t1:#8297EA}}
 :root[data-theme="dark"] .hxs{--t1:#8297EA}
 .hxs #lat circle{fill:var(--edge)}
-.hxpanel{max-width:760px;margin:6px auto 0}
+.hxpanel{margin:6px 0 0}
 .hxp{border-top:3px solid var(--vc);padding:20px 2px 4px}
 .hxp-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
 .hxp-k{margin:0 0 4px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
@@ -399,6 +400,244 @@ h3 a.fac{color:inherit;text-decoration:underline;text-decoration-thickness:1px;t
 .hxp li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:7px;background:var(--vc);clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
 .hxp li span{color:var(--soft);font-size:13.5px}
 .hxp-go{display:inline-block;margin-top:18px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--vc);padding-bottom:2px}
+.hxd{margin:26px 0 0;font-family:var(--sans);font-size:15px;line-height:1.45;color:var(--ink);--faint:#99938B;--white:#FFFFFF;--blend:multiply}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hxd{--faint:#76868F;--blend:screen}}
+:root[data-theme="dark"] .hxd{--faint:#76868F;--blend:screen}
+.hxd h3{font-family:var(--serif);font-weight:400;font-size:1.3rem;line-height:1.25;margin:0;text-wrap:balance}
+.hxd h4{margin:0 0 4px;font-size:15px;font-weight:600;color:var(--ink)}
+.hxd a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+.hxd img,.hxd video{max-width:100%}
+.hxd .hxtop{display:flex;align-items:flex-end;gap:12px}
+.hxd .hxtop .htabs{flex:1 1 auto;min-width:0}
+.hxd .hxx{flex:none;width:32px;height:32px;margin-bottom:6px;border:1px solid var(--rule);border-radius:50%;color:var(--soft);font-size:18px;line-height:1;display:grid;place-items:center}
+.hxd .hxx:hover{color:var(--ink);border-color:var(--edge)}
+.hxd .hback .chip{display:inline-flex;align-items:center;padding:7px 14px;border:1px solid var(--rule);border-radius:999px;font-size:13.5px;color:var(--soft)}
+.hxd .hback .chip:hover{color:var(--ink);border-color:var(--edge)}
+.hxd .hx{width:15px;height:13px;margin-top:.22em;background:var(--vc);clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);display:block}
+.hxd .cdesc p.ra{font-size:13px;font-style:italic;color:var(--soft)}
+.hxd .card p.ra, .hxd .pbd p.ra{margin:6px 0 0;font-size:12.5px;line-height:1.45;font-style:italic;color:var(--soft)}
+.hxd .htabs{display:flex;flex-wrap:wrap;gap:6px 4px;padding-block:26px 0;border-bottom:1px solid var(--rule)}
+@media (min-width:761px){.hxd .htabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:var(--paper);padding-block:14px 0}}
+.hxd .htab{display:inline-flex;align-items:center;gap:6px;padding:7px 12px 9px;margin-bottom:-1px;border:0;border-bottom:2px solid transparent;background:none;font:inherit;font-size:14px;color:var(--soft);cursor:pointer}
+.hxd .htab .hx{width:10px;height:11px}
+.hxd .htab:hover{color:var(--ink)}
+.hxd .htab[aria-pressed="true"]{color:var(--ink);font-weight:600;border-bottom-color:var(--ink)}
+.hxd .htab:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.hxd .decks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:4px}
+.hxd .deck{border:1px solid var(--rule);border-radius:12px;overflow:hidden;min-width:0}
+.hxd .dtop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;padding:10px 14px;border-bottom:1px solid var(--rule)}
+.hxd .dtop h4{margin:0;font-size:15px;font-weight:600}
+.hxd .dn{font-size:13px;color:var(--soft)}
+.hxd .dscroll{max-height:min(70vh,520px);overflow-y:auto;display:grid;gap:12px;padding:12px;background:color-mix(in srgb,var(--ink) 6%,var(--paper));overscroll-behavior:contain}
+.hxd .dscroll img{display:block;width:100%;height:auto;aspect-ratio:auto 16/9;border-radius:4px;background:#fff;box-shadow:0 1px 4px color-mix(in srgb,var(--ink) 18%,transparent)}
+.hxd .dscroll:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.hxd .hdetail .agrp h3{margin-top:22px}
+.hxd .hhead{display:grid;gap:7px;margin:28px 0 14px;padding:28px 34px 30px;border-left:4px solid var(--vc);border-radius:0 12px 12px 0;background:color-mix(in srgb,var(--vc) 13%,var(--paper));--fc:var(--ink)}
+.hxd .hk{color:color-mix(in srgb,var(--fc) 72%,var(--ink))}
+.hxd .hhead h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.4rem,2.5vw,1.8rem);line-height:1.25;margin:4px 0 0;text-wrap:balance}
+.hxd .hmeta{margin:0;font-size:14px;color:var(--soft)}
+.hxd .hfocus{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+@media (max-width:760px){.hxd .hhead{padding:20px 18px 22px}}
+.hxd .hfocus span{padding:5px 12px;border-radius:99px;border:1px solid color-mix(in srgb,var(--vc) 75%,var(--paper));background:var(--paper);font-size:13.5px;line-height:1.3}
+.hxd .hintro{margin:12px 0 0;font-size:16px;line-height:1.65;max-width:54em;text-wrap:pretty}
+.hxd .hintro a{font-weight:500}
+.hxd .hback{margin-top:30px}
+.hxd .abs{margin:0 0 6px 25px;max-width:44em;min-width:0}
+.hxd .abs summary{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:1px solid var(--edge);border-radius:50%;font-size:14px;line-height:1;color:var(--soft);list-style:none;cursor:pointer}
+.hxd .abs summary::-webkit-details-marker{display:none}
+.hxd .abs summary::after{content:"+";font-weight:400}
+.hxd .abs[open] summary{margin-bottom:0}
+.hxd .abs[open] summary::after{content:"\2212"}
+.hxd .abs summary:hover{color:var(--ink);border-color:var(--ink)}
+.hxd .abs summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.hxd .abs p{margin:4px 0 8px;font-size:14px;line-height:1.55;color:var(--ink)}
+.hxd .plist{display:grid;border-top:1px solid var(--rule)}
+.hxd .cards.splitg{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 18px}
+.hxd .splitg>.sgh{grid-row:1;margin-top:8px}
+.hxd .splitg>.card{grid-row:2}
+@media (max-width:760px){.hxd .cards.splitg{grid-template-columns:minmax(0,1fr);gap:18px}
+.hxd .splitg>.sgh, .hxd .splitg>.card{grid-row:auto;grid-column:auto!important}
+.hxd .splitg>.sgh{margin:18px 0 0}}
+.hxd .rablock{min-width:0;align-self:start}
+.hxd .rablock.s1{grid-column:span 1}
+.hxd .rablock.s2{grid-column:span 2}
+.hxd .rablock.s3{grid-column:1/-1;margin-top:6px}
+.hxd .rah{margin:2px 0 8px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.hxd .rablock .prow{grid-template-columns:76px minmax(0,1fr);gap:14px;padding:14px 2px}
+.hxd .rablock.s3 .plist{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;border-top:0}
+.hxd .rablock.s3 .prow{border-top:1px solid var(--rule);border-bottom:0}
+@media (max-width:640px){.hxd .rablock.s1, .hxd .rablock.s2{grid-column:1/-1}
+.hxd .rablock.s3 .plist{grid-template-columns:minmax(0,1fr)}}
+.hxd .plist.pl2{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;border-top:0}
+.hxd .plist.pl2 .prow{grid-template-columns:84px minmax(0,1fr);gap:16px;padding:16px 4px;border-top:1px solid var(--rule);border-bottom:0}
+@media (max-width:760px){.hxd .plist.pl2{grid-template-columns:minmax(0,1fr)}
+.hxd .plist.pl2 .prow{grid-template-columns:68px minmax(0,1fr)}}
+.hxd .prow{display:grid;grid-template-columns:112px minmax(0,1fr);gap:22px;align-items:start;padding:20px 6px;border-bottom:1px solid var(--rule);scroll-margin-top:20px;border-radius:6px;transition:background .3s}
+.hxd .prow.focus{background:color-mix(in srgb,var(--vc) 14%,var(--paper))}
+.hxd .pth{aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:color-mix(in srgb,var(--vc) 26%,var(--paper))}
+.hxd .pth img, .hxd .pth svg{display:block;width:100%;height:100%;object-fit:cover}
+.hxd .pbd{min-width:0}
+.hxd .pbd h4{margin:0;font-size:16.5px;font-weight:600;line-height:1.35;text-wrap:pretty}
+.hxd .pbd .ft{margin:3px 0 0;font-size:13.5px;font-style:italic;color:var(--soft)}
+.hxd .pm{display:flex;flex-wrap:wrap;gap:2px 8px;margin:5px 0 0;font-size:13.5px;color:var(--soft)}
+.hxd .pm em{font-style:italic}
+.hxd .pm i{font-style:normal;color:var(--faint)}
+.hxd .pbd .cdesc{margin:8px 0 0}
+.hxd .pbd .lks{margin-top:6px}
+@media (max-width:560px){.hxd .prow{grid-template-columns:68px minmax(0,1fr);gap:14px;padding:16px 2px}}
+.hxd .card .abs{margin:4px 0 0}
+.hxd .cdesc{margin:6px 0 2px}
+.hxd .cdesc summary{width:24px;height:24px}
+.hxd .cdesc p{font-size:14.5px;line-height:1.6}
+.hxd .nw{white-space:nowrap}
+.hxd .abrand{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin:14px 0 2px}
+.hxd .alogo{display:block;height:46px;width:auto;max-width:100%;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:6px 12px}
+.hxd .alogoa{display:block;border-radius:10px;transition:transform .15s,box-shadow .15s}
+.hxd .alogoa:hover{transform:translateY(-1px);box-shadow:0 4px 14px color-mix(in srgb,var(--ink) 18%,transparent)}
+.hxd .alogoa:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.hxd .alinks{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+.hxd .alinks a{font-weight:500}
+.hxd .sw .hx{margin:0}
+.hxd .agrp h3{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:400;font-size:1.35rem;margin:36px 0 14px;color:color-mix(in srgb,var(--fc,var(--soft)) 78%,var(--ink))}
+.hxd .agrp+.agrp{margin-top:40px;border-top:1px solid var(--rule)}
+.hxd .agrp+.agrp>h3:first-child{margin-top:34px}
+.hxd .agrp h3::before{content:"";flex:none;width:20px;height:3px;border-radius:2px;background:var(--fc,var(--edge))}
+.hxd .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.hxd .cards.rowc{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.hxd .cards.rowc .art{aspect-ratio:5/2}
+.hxd .cards.rowc .cb{padding:12px 14px 14px}
+@media (max-width:640px){.hxd .cards.rowc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:400px){.hxd .cards.rowc{grid-template-columns:minmax(0,1fr)}}
+.hxd .card{border-radius:8px;overflow:hidden;background:color-mix(in srgb,var(--vc) 10%,var(--paper));display:flex;flex-direction:column;scroll-margin-top:20px;transition:box-shadow .3s}
+.hxd .card .art{aspect-ratio:16/7;max-width:100%;display:block;background:color-mix(in srgb,var(--vc) 26%,var(--paper))}
+.hxd .card .art svg{display:block;width:100%;height:100%}
+.hxd .card .art img{display:block;width:100%;height:100%;object-fit:cover}
+.hxd .card .art video, .hxd .pth video{display:block;width:100%;height:100%;object-fit:cover;background:var(--rule)}
+.hxd .card .art{position:relative}
+.hxd .card .art .abadge{position:absolute;left:10px;top:10px;display:flex;align-items:center;gap:8px;max-width:calc(100% - 20px);padding:6px 11px 6px 7px;border-radius:10px;background:rgba(255,255,255,.96);box-shadow:0 2px 10px rgba(0,0,0,.16);color:#1F2228;font-size:12px;font-weight:600;line-height:1.22}
+.hxd .card .art .abadge img{display:block;width:30px;height:29px;object-fit:contain}
+.hxd .card .art.asplit{display:flex;align-items:center;justify-content:center;padding:0 16px;background:color-mix(in srgb,var(--vc) 22%,var(--paper));background-image:linear-gradient(color-mix(in srgb,var(--vc) 24%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--vc) 24%,transparent) 1px,transparent 1px);background-size:22px 22px;background-position:-1px -1px}
+.hxd .spl{display:grid;grid-template-columns:auto 18px minmax(0,1fr);align-items:center;width:100%;max-width:380px;font-family:var(--sans)}
+.hxd .spr{display:grid;gap:2px;padding:9px 12px;border-radius:8px;background:var(--ink);color:var(--paper);white-space:nowrap}
+.hxd .spr b{font-size:13px;font-weight:700}
+.hxd .spr i, .hxd .spk i{font-style:normal;font-size:10.5px;line-height:1.2;opacity:.78;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hxd .spc{height:1.5px;background:color-mix(in srgb,var(--ink) 55%,transparent)}
+.hxd .spk{position:relative;display:grid;gap:5px;margin:0 0 0 12px;padding:0;list-style:none}
+.hxd .spk::before{content:"";position:absolute;left:-12px;top:15px;bottom:15px;border-left:1.5px solid color-mix(in srgb,var(--ink) 55%,transparent)}
+.hxd .spk li{position:relative;display:grid;gap:1px;min-height:30px;align-content:center;padding:3px 10px;border-radius:7px;background:var(--paper);border:1px solid color-mix(in srgb,var(--vc) 70%,var(--paper));color:var(--ink);min-width:0}
+.hxd .spk li::before{content:"";position:absolute;left:-13px;top:50%;width:12px;border-top:1.5px solid color-mix(in srgb,var(--ink) 55%,transparent)}
+.hxd .spk li b{font-size:12px;font-weight:650;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hxd .spk li.hi{border:1.5px solid var(--ink);box-shadow:0 2px 8px color-mix(in srgb,var(--ink) 14%,transparent)}
+.hxd .card .cb{padding:14px 16px 16px;display:grid;gap:4px;min-width:0}
+.hxd .card h4{margin:0;font-size:16px;font-weight:600;line-height:1.3;text-wrap:balance}
+.hxd .card .w, .hxd .card .s{margin:0;font-size:13.5px;color:var(--soft)}
+.hxd .mins{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.hxd .mtag{display:inline-block;font-size:12.5px;font-weight:600;line-height:1.3;padding:3px 10px;border-radius:99px;color:var(--mt);background:var(--mtb)}
+.hxd .card .w.pl{margin-top:2px;font-size:13.5px;font-weight:500;color:var(--soft);line-height:1.4}
+.hxd .card .w.pl em{font-style:normal}
+.hxd .card .w .ilk{font-style:normal;font-weight:500;color:var(--soft);text-decoration:none}
+.hxd .card .w .ilk:hover{color:var(--ink);text-decoration:underline}
+.hxd .card .ft{margin:-2px 0 0;font-size:13.5px;line-height:1.4;font-style:italic;color:var(--soft)}
+.hxd .card .q{margin:4px 0 0;font-size:14.5px}
+.hxd .card .cq{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--ink)}
+.hxd .pbd .cq{margin:6px 0 0;font-size:14px;line-height:1.5}
+.hxd .card .lk{margin-top:6px;font-size:13.5px;font-weight:500;color:var(--soft);text-decoration:none}
+.hxd .card .lk:hover{color:var(--ink);text-decoration:underline}
+.hxd .card.focus{box-shadow:0 0 0 3px var(--vc),0 8px 24px color-mix(in srgb,var(--vc) 40%,transparent)}
+.hxd .chips{display:flex;flex-wrap:wrap;gap:8px}
+.hxd .tag{padding:7px 14px;border-radius:99px;background:color-mix(in srgb,var(--vc) 26%,var(--paper));font-size:14px}
+.hxd /* Galleries */
+.lks{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px}
+.hxd .lks .lk{margin-top:0}
+.hxd .lks .lkp{font-size:12.5px;font-style:italic;color:var(--soft);opacity:.85;margin-right:-6px;align-self:center}
+.hxd .mgal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px;align-items:start}
+.hxd .mgal figure{margin:0;min-width:0;display:grid;gap:6px}
+.hxd .mgal figcaption{font-size:13px;color:var(--soft);line-height:1.35}
+.hxd .mp img, .hxd .mv video{display:block;width:100%;max-width:100%;height:auto;border-radius:8px;background:color-mix(in srgb,var(--vc) 18%,var(--paper))}
+.hxd .mv video{max-height:600px;object-fit:contain;background:#000}
+.hxd .mp img{aspect-ratio:4/3;object-fit:cover}
+.hxd .mfeat{display:grid;grid-template-columns:minmax(0,300px);justify-content:center;gap:10px 16px}
+.hxd .mfeat.has-side{grid-template-columns:minmax(0,300px) minmax(0,150px)}
+.hxd .mfeat .mv{margin:0;grid-column:1;grid-row:1;min-width:0}
+.hxd .mvcap{grid-column:1;grid-row:2;margin:0;font-size:14px;color:var(--soft);text-align:center}
+.hxd .mside{grid-column:2;grid-row:1;min-width:0;display:flex;flex-direction:column;gap:8px;contain:size;overflow:hidden}
+.hxd .mfeat video{display:block;width:100%;height:auto;border-radius:12px;background:#000;object-fit:contain;box-shadow:0 12px 32px color-mix(in srgb,var(--ink) 20%,transparent)}
+.hxd .mrefh{margin:0;font-size:12px;line-height:1.3;color:var(--soft)}
+.hxd .mxrow{display:grid;grid-template-columns:minmax(0,380px) minmax(0,380px);justify-content:center;gap:24px 44px;align-items:start}
+.hxd .mapp, .hxd .mpilot{display:grid;gap:10px;min-width:0;align-content:start}
+.hxd .mlab{margin:0;font-size:13px;font-weight:600;color:var(--soft);letter-spacing:.02em}
+.hxd .mshots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px}
+.hxd .mshots .phone{width:100%;border-radius:18px;padding:5px}
+.hxd .mshots .phone img{border-radius:14px}
+.hxd .mxrow .mfeat{justify-content:start}
+.hxd .mxrow .mfeat.has-side{grid-template-columns:minmax(0,230px) minmax(0,130px)}
+@media (max-width:860px){.hxd .mxrow{grid-template-columns:minmax(0,1fr);justify-content:stretch}
+.hxd .mxrow .mfeat{justify-content:center}}
+.hxd .steps{list-style:none;margin:4px 0 26px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;counter-reset:st}
+.hxd .steps li{position:relative;padding:12px 14px 12px 46px;border:1px solid var(--rule);border-radius:10px;counter-increment:st;min-width:0}
+.hxd .steps li::before{content:counter(st);position:absolute;left:14px;top:13px;width:22px;height:22px;border-radius:50%;background:var(--vc);color:var(--vk);font-size:12px;font-weight:700;display:grid;place-items:center}
+.hxd .steps b{display:block;font-size:15px}
+.hxd .steps span{display:block;font-size:14px;line-height:1.45;color:var(--soft);margin-top:2px}
+.hxd .mrefs{flex:1;min-height:0;display:grid;gap:8px}
+.hxd .mref{min-height:0}
+@media (max-width:520px){.hxd .mfeat.has-side{grid-template-columns:minmax(0,1fr) 96px;gap:10px}}
+.hxd .mref img{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px}
+.hxd .mgal.has-video{grid-template-columns:minmax(0,.8fr) repeat(2,minmax(0,1fr))}
+.hxd .mgal.has-video .mv{grid-row:span 2}
+.hxd .mgal.has-video{align-items:stretch}
+.hxd .mgal.has-video .mp{position:relative;aspect-ratio:4/3;min-width:0;width:100%;justify-self:stretch}
+.hxd .mgal.has-video .mp img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto}
+@media (max-width:640px){.hxd .mgal.has-video{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hxd .mgal.has-video .mv{grid-column:1/-1;grid-row:auto}
+.hxd .mv video{max-height:480px}}
+.hxd .ms{justify-items:center;text-align:center}
+.hxd .phone{width:min(100%,210px);border-radius:26px;padding:7px;background:var(--ink);box-shadow:0 10px 28px color-mix(in srgb,var(--ink) 22%,transparent)}
+.hxd .phone img{display:block;width:100%;height:auto;border-radius:20px}
+.hxd .stores{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.hxd .store{display:flex;align-items:center;gap:9px;padding:8px 16px 8px 12px;border-radius:10px;background:var(--ink);color:var(--paper);text-decoration:none;line-height:1.15}
+.hxd .store .ic{width:22px;height:22px;stroke:var(--paper)}
+.hxd .store small{display:block;font-size:11px;opacity:.75}
+.hxd .store b{display:block;font-size:15px;font-weight:600}
+.hxd a.store:hover{box-shadow:0 0 0 3px var(--vc)}
+.hxd .ic{fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hxd .fkick{margin:0;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,var(--fc) 74%,var(--ink))}
+.hxd .bfchips .tag{background:color-mix(in srgb,var(--wine) 8%,var(--paper))}
+.hxd .gsub{margin:-4px 0 18px;max-width:46em;font-size:15px;line-height:1.6;color:var(--soft)}
+.hxd .pgal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.hxd .pgal figure{position:relative;margin:0;overflow:hidden;border-radius:12px;background:var(--rule);min-width:0}
+.hxd .pgal img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hxd .pgal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:11.5px;line-height:1.35;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.62))}
+@media (max-width:760px){.hxd .pgal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hxd .talks{margin:20px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.hxd .talks li{display:grid;grid-template-columns:minmax(0,1fr) auto 92px;gap:4px 18px;align-items:baseline;padding:13px 2px;border-bottom:1px solid var(--rule)}
+@media (max-width:760px){.hxd .talks li{grid-template-columns:minmax(0,1fr) auto}}
+.hxd .card.editing .cb{gap:10px}
+.hxd .cards.editing{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+.hxd .eitem .hx{margin-top:0}
+@media (prefers-reduced-motion:reduce){.hxd .card{transition:none}}
+.hxd .talks{margin:18px 0 0;padding:0;list-style:none;border-top:0}
+.hxd .talks li{display:block;padding:4px 0;border-bottom:0;font-size:15px;line-height:1.55;color:var(--ink)}
+.hxd .talks .tky{font-size:inherit;text-align:left;white-space:normal;color:var(--soft)}
+@media (max-width:760px){.hxd .talks li{display:block}}
+.hxd .talks{position:relative;margin:22px 0 0;padding:0;list-style:none;border-top:0}
+.hxd .talks li{position:relative;display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 30px;align-items:baseline;padding:8px 0;border-bottom:0;font-size:15px;line-height:1.55}
+.hxd .talks li::before{content:"";position:absolute;left:90px;top:0;bottom:0;width:2px;background:color-mix(in srgb,var(--vc) 50%,var(--paper))}
+.hxd .talks li:first-child::before{top:20px}
+.hxd .talks li:last-child::before{bottom:auto;height:20px}
+.hxd .talks li::after{content:"";position:absolute;left:84px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid color-mix(in srgb,var(--vc) 75%,var(--ink))}
+.hxd .talks li:first-child::after{background:color-mix(in srgb,var(--vc) 75%,var(--ink))}
+.hxd .tkd{font:600 11.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);text-align:right;white-space:nowrap}
+.hxd .tkx{min-width:0;color:var(--ink)}
+.hxd .tkp{margin-left:10px;font-size:13.5px;color:var(--soft)}
+@media (max-width:760px){.hxd .talks li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:0 28px}
+.hxd .tkd{font-size:10.5px;letter-spacing:.05em}
+.hxd .talks li::before{left:75px}
+.hxd .talks li::after{left:69px}
+.hxd .tkp{display:block;margin-left:0}}
+.hxd .netleg i.lk{background:color-mix(in srgb,var(--ink) 30%,transparent);border-radius:2px;height:3px;width:16px;vertical-align:3px}
+.hxd .cdx{margin:12px 0 0}
+.hxd .cdxb{display:inline-block;text-decoration:none;padding:6px 12px;border:1px solid color-mix(in srgb,var(--t1) 40%,var(--rule));border-radius:999px;background:color-mix(in srgb,var(--c1) 12%,var(--paper));font:600 12.5px var(--sans);color:var(--ink);cursor:pointer}
+.hxd .cdxb:hover{background:color-mix(in srgb,var(--c1) 24%,var(--paper))}
 </style>
 </head>
 <body>
@@ -507,7 +746,7 @@ h3 a.fac{color:inherit;text-decoration:underline;text-decoration-thickness:1px;t
   </section>
 
     <section class="sec" id="background" aria-labelledby="s4">
-    <div class="sh mono"><span class="n">04</span><span id="s4">Background</span></div>
+    <div class="sh mono"><span class="n">04</span><span id="s4">Training and Experience</span></div>
     <div class="hxs">
       <p class="maphint"><span class="mh-c">Click a hexagon to see the work behind it</span><span class="mh-t">Tap a hexagon to see the work behind it</span> <i aria-hidden="true">&#8595;</i></p>
       <div id="stage" role="group" aria-label="Interactive map of six parts of my background and how they connect">
@@ -610,7 +849,7 @@ h3 a.fac{color:inherit;text-decoration:underline;text-decoration-thickness:1px;t
 <script>
 /* Background map: the hexagon from the current site, with "Six Chapters" in the centre. */
 (function(){
-  var HX={"areas": [{"key": "consulting", "title": "Strategy Consulting", "sub": "Tech Adoption\nMarket Entry", "ab": "Consulting", "name": "Strategy Consulting · Tech Adoption · Market Entry", "icon": "brief", "head": "Strategy Consulting", "meta": "Software · Fintech · Manufacturing", "groups": [{"h": "Selected Projects", "cards": [{"t": "Digital Transformation: Kia Global", "l": "Kia Global · digital transformation", "s": null, "url": "https://formingworld.com/kia-digital-transformation-part1/"}, {"t": "Go-to-Market Strategy: Notion's Market Entry into Korea", "l": "Notion · market entry", "s": null, "url": "https://marketerasia.com/notion-south-korea/"}, {"t": "Hybrid Cloud Adoption and Strategic Risk: Hitachi Vantara and Siemens Energy", "l": "Hitachi Vantara · Siemens Energy", "s": null, "url": "https://www.nasdaq.com/press-release/hitachi-vantara-unifies-cloud-management-with-updated-hyperconverged-infrastructure"}], "chips": []}]}, {"key": "strategy", "title": "SNU", "sub": "Strategy\nEntrepreneurship\nInt'l Business", "ab": "SNU", "name": "SNU · Strategy · Entrepreneurship · Int'l Business", "icon": "compass", "head": "Seoul National University", "meta": "M.S. Strategy and International Business", "groups": [{"h": "Research", "cards": [{"t": "Market Reaction Following Corporate Crisis: The Role of ESG & Crisis Response Speed", "l": "Product recalls and firm risk", "s": "M.S. Thesis", "url": "https://journals.aom.org/doi/10.5465/AMPROC.2024.11914abstract"}, {"t": "Product Problem or Company Problem? Recall Disclosure and External Evaluation", "l": "Recall disclosure", "s": "Working paper", "url": null}, {"t": "SNU in Social Impact and Regional Innovation Clusters", "l": "SNU in Social Impact · regional innovation", "s": null, "url": null}], "chips": []}, {"h": "Conference presentations", "cards": [], "chips": []}]}, {"key": "entrepreneur", "title": "AI EdTech Startup", "sub": "AI Tutor\nCo-founder", "ab": "Startup", "name": "AI EdTech Startup · AI Tutor · Co-founder", "icon": "rocket", "head": "AI Edu Studio", "meta": "Co-founder", "groups": [{"h": "Entrepreneurial Experience", "cards": [], "chips": []}]}, {"key": "policy", "title": "KIET", "sub": "Industrial Policy\nGov't Think Tank", "ab": "KIET", "name": "KIET · Industrial Policy · Gov't Think Tank", "icon": "balance", "head": "Korea Institute for Industrial Economics and Trade", "meta": "Researcher", "groups": [{"h": "Policy research", "cards": [{"t": "Sustainability for Survival: Strategies for Korean Battery Makers in the European Market", "l": null, "s": "KIET Industrial Economic Review, 2025", "url": "https://ssrn.com/abstract=5132325"}, {"t": "Policy Proposals in Response to Changes in Global Energy & Battery Industrial and Trade Policies", "l": "Clean energy and battery policy", "s": "with Ministry of Trade, Industry and Energy, 2024", "url": null}, {"t": "Innovation Strategy and Cluster Development in the Renewable Energy Industry: The Case of Pohang Valley Tech Hub", "l": "Pohang Valley Tech Hub", "s": "with Ministry of Trade, Industry and Energy, 2024", "url": null}], "chips": []}]}, {"key": "quant", "title": "Columbia", "sub": "Quantitative Methods\nCausal Inference", "ab": "Columbia", "name": "Columbia · Quantitative Methods · Causal Inference", "icon": "linechart", "head": "Columbia University", "meta": "M.A. Quantitative Methods in the Social Sciences", "groups": [{"h": "Startups and the organization of work", "cards": [{"t": "Future of Work and Work Design: A Field Experiment on Work Arrangements in Digitally Mediated Jobs", "l": "The Future of Work", "s": "M.A. thesis · Advisor: Laura Boudreau", "url": null}, {"t": "Relational Contracts: Cooperation in Repeated Games", "l": null, "s": null, "url": null}], "chips": []}, {"h": "Nationalism and corporate activism", "cards": [{"t": "Organizational nationalism in digital marketplaces", "l": "Organizational nationalism", "s": null, "url": null}, {"t": "Historical legacies and corporate activism after BLM 2020", "l": "Corporate activism after BLM 2020", "s": null, "url": null}], "chips": []}]}, {"key": "research", "title": "HBS", "sub": "AI & Tech Strategy\nPolitical Economy", "ab": "HBS", "name": "HBS · AI & Tech Strategy · Political Economy", "icon": "atom", "head": "Harvard Business School", "meta": "Predoctoral Research Associate", "groups": [{"h": "Frontier technology and advantage", "cards": [{"t": "The Technology Clock: Expected Arrival and Investment Timing in Emerging Technologies", "l": "Technology Clock", "s": "Proposal under review at Organization Science", "url": null}, {"t": "Knowledge Networks and Strategic Foresight in Emerging Technologies", "l": "Strategic Foresight", "s": "Research in progress", "url": null}, {"t": "Configuring AI in Multinational Enterprises: Managerial Capabilities and the Gains from Adoption", "l": "Configuring AI", "s": "Under review at Global Strategy Journal", "url": null}, {"t": "The AI Bubble", "l": "The AI Bubble", "s": "Research paper in progress; HBR article in preparation", "url": null}, {"t": "AI Wars: Competition and Partnerships in the AI Industry", "l": "AI Wars", "s": "Research in progress", "url": null}, {"t": "RADIA: Research on AI Diffusion and Innovation in Africa", "l": "RADIA", "s": "Research in progress", "url": null}, {"t": "Scientist Mobility and Recombination of Expertise", "l": "Scientist mobility", "s": "Research in progress", "url": null}], "chips": []}, {"h": "Geopolitics and the direction of innovation", "cards": [{"t": "Critical Input Control and Technological Leadership", "l": "Critical Inputs", "s": "Research proposal", "url": null}, {"t": "State vs. Market-Oriented Innovation", "l": "State vs. Market", "s": "Research in progress", "url": null}, {"t": "Trading on Ideology in the 2025 Trade War", "l": "SMB Tariff", "s": "Research in progress", "url": null}], "chips": []}, {"h": "Entrepreneurial bets under uncertainty", "cards": [{"t": "Proprietary AI and the Durability of Startup Advantage", "l": "AI Moats", "s": "Proposal under review at Organization Science", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7818820"}, {"t": "Commitment under Uncertainty: Experimental Evidence on Entrepreneurial Opportunity Development", "l": "Commitment Compass", "s": "Research in progress", "url": null}, {"t": "Entrepreneurial Projection Strategy", "l": null, "s": "Research in progress", "url": null}], "chips": []}]}], "links": [{"a": 5, "b": 2, "bend": 0, "text": "Building an AI product → studying AI advantage"}, {"a": 2, "b": 1, "bend": 0, "text": "Studying entrepreneurs → becoming one"}, {"a": 1, "b": 4, "bend": 0, "text": "Strategy research → causal methods"}, {"a": 4, "b": 0, "bend": 0, "text": "Business questions → causal evidence"}, {"a": 0, "b": 3, "bend": 0, "text": "Firms' digital transformation → national industrial policy"}, {"a": 3, "b": 5, "bend": 0, "text": "Supply chains → tariffs and export controls"}, {"a": 5, "b": 1, "bend": -0.12, "text": "Firm strategy → technology strategy"}, {"a": 1, "b": 0, "bend": -0.12, "text": "Digital transformation → firm strategy"}, {"a": 0, "b": 5, "bend": -0.12, "text": "Advising tech firms → studying them"}, {"a": 2, "b": 4, "bend": -0.12, "text": "Remote and hybrid learning → remote and hybrid work", "aux": true}, {"a": 4, "b": 3, "bend": -0.12, "text": "Policy questions → causal methods", "aux": true}, {"a": 3, "b": 2, "bend": -0.12, "text": "One firm → whole industries", "aux": true}, {"a": 5, "b": 4, "bend": 0, "text": "Causal inference → trade data at scale", "aux": true}, {"a": 1, "b": 3, "bend": 0, "text": "Regulation and firms", "aux": true}, {"a": 0, "b": 2, "bend": 0, "text": "Advising startups → founding one", "aux": true}], "hexOrder": [5, 2, 1, 4, 0, 3], "center": "", "centerKick": "", "icons": {"brief": "<rect x=\"3.5\" y=\"7.5\" width=\"17\" height=\"12\" rx=\"2\"/><path d=\"M9 7.5V5.5h6v2M3.5 12.5h17\"/>", "compass": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M15.5 8.5l-2 5-5 2 2-5z\"/>", "rocket": "<path d=\"M12 3c3.2 2.2 4.8 5.6 4.5 9.6L14 15h-4l-2.5-2.4C7.2 8.6 8.8 5.2 12 3z\"/><circle cx=\"12\" cy=\"9.5\" r=\"1.6\"/><path d=\"M9.6 15.2 8 19.5l2.6-1.6M14.4 15.2 16 19.5l-2.6-1.6M7.5 12.6 4.5 14l1.2 2.8M16.5 12.6l3 1.4-1.2 2.8\"/>", "balance": "<path d=\"M12 4v16M7 20h10M4 7h16\"/><path d=\"M6 7l-3 6a3 3 0 0 0 6 0zM18 7l-3 6a3 3 0 0 0 6 0z\"/>", "linechart": "<path d=\"M4 20V4M4 20h16\"/><path d=\"M7 15.5l4-4.5 3 3 5.5-6.5\"/>", "atom": "<circle cx=\"12\" cy=\"12\" r=\"1.6\"/><ellipse cx=\"12\" cy=\"12\" rx=\"9\" ry=\"3.6\"/><ellipse cx=\"12\" cy=\"12\" rx=\"9\" ry=\"3.6\" transform=\"rotate(60 12 12)\"/><ellipse cx=\"12\" cy=\"12\" rx=\"9\" ry=\"3.6\" transform=\"rotate(120 12 12)\"/>"}};
+  var HX={"areas": [{"key": "consulting", "name": "Strategy Consulting · Tech Adoption · Market Entry", "title": "Strategy Consulting", "sub": "Tech Adoption\nMarket Entry", "ab": "Consulting", "head": "Strategy Consulting", "meta": "Software · Fintech · Manufacturing", "intro": "", "groups": [{"h": "Selected Projects", "cards": [{"id": "dx", "t": "Digital Transformation: Kia Global", "tg": "sif", "x": [5], "l": "Kia Global · digital transformation", "ic": "cloud", "img": "assets/card_kia_real.jpg", "url": "https://formingworld.com/kia-digital-transformation-part1/", "ul": "FormingWorld", "more": ["Google Cloud|https://cloud.google.com/customers/kia?hl=ko", "CES 2019|https://www.kiamedia.com/us/es/media/pressreleases/14844/ces-2019-kia-prepares-for-post-autonomous-driving-era-with-ai-based-real-time-emotion-recognition-te"], "w": "with Kia Global, Google Cloud", "abs": "Digital transformation of manufacturing process engineering for Kia worldwide, and a Google Cloud–based data platform built with Google.", "lp": "Background"}, {"id": "notion", "l": "Notion · market entry", "t": "Go-to-Market Strategy: Notion's Market Entry into Korea", "url": "https://marketerasia.com/notion-south-korea/", "ul": "Marketer Asia", "tg": "sg", "x": [5], "ic": "flag", "img": "assets/card_notion_real.jpg", "w": "with Notion", "abs": "Supported Notion's entry into Korea, its first market beyond English, in 2020.", "lp": "Background"}, {"id": "hitachi", "l": "Hitachi Vantara · Siemens Energy", "t": "Hybrid Cloud Adoption and Strategic Risk: Hitachi Vantara and Siemens Energy", "w": "with Hitachi Vantara, Siemens", "url": "https://www.nasdaq.com/press-release/hitachi-vantara-unifies-cloud-management-with-updated-hyperconverged-infrastructure", "ul": "Hitachi Vantara", "more": ["Siemens Energy|https://www.siemens-energy.com/global/en/home/press-releases/siemens-energys-debut-stock-market.html"], "tg": "fcg", "ic": "cloud", "img": "assets/card_bubble.jpg", "abs": "Supported enterprise adoption of hybrid cloud and hyperconverged infrastructure (HCI) with Hitachi Vantara, 2019–2021. For Siemens, analyzed the strategic and structural risks of spinning off its gas and power business as Siemens Energy, listed in September 2020, and supported its successful appeal against sanctions by the Korea Fair Trade Commission.", "lp": "Background"}]}], "focus": ["Technology adoption", "Process innovation", "Digital transformation", "Go-to-market strategy"], "icon": "brief"}, {"key": "strategy", "name": "SNU · Strategy · Entrepreneurship · Int'l Business", "title": "SNU", "sub": "Strategy\nEntrepreneurship\nInt'l Business", "ab": "SNU", "head": "Seoul National University", "meta": "M.S. Strategy and International Business", "intro": "", "groups": [{"h": "Research", "split": [{"h": "Product recalls and firm risk", "n": 2}, {"h": "Social impact", "n": 1}], "cards": [{"id": "esg", "l": "Product recalls and firm risk", "t": "Market Reaction Following Corporate Crisis: The Role of ESG & Crisis Response Speed", "w": "with Theresa S. Cho", "s": "M.S. Thesis", "q": "How do product recalls turn into firm-specific risk?", "tg": "sp", "ic": "shield", "img": "assets/card_recall.jpg", "deck": ["assets/deck_s-01.jpg", "assets/deck_s-02.jpg", "assets/deck_s-03.jpg", "assets/deck_s-04.jpg", "assets/deck_s-05.jpg", "assets/deck_s-06.jpg", "assets/deck_s-07.jpg", "assets/deck_s-08.jpg", "assets/deck_s-09.jpg", "assets/deck_s-10.jpg", "assets/deck_s-11.jpg", "assets/deck_s-12.jpg", "assets/deck_s-13.jpg", "assets/deck_s-14.jpg", "assets/deck_s-15.jpg", "assets/deck_s-16.jpg", "assets/deck_s-17.jpg", "assets/deck_s-18.jpg", "assets/deck_s-19.jpg", "assets/deck_s-20.jpg"], "dh": "Thesis presentation", "k": "Product Recalls, Crisis Response, and Firm Risk", "url": "https://journals.aom.org/doi/10.5465/AMPROC.2024.11914abstract", "ul": "AOM Proceedings", "abs": "Evidence from FDA high-severity Class I recalls across industries on market penalties, crisis response speed, and post-crisis risk.", "note": "Accepted at SMS 2024", "pres": ["Academy of Management Annual Meeting, Chicago · Oral · Aug 2024", "SMS Paper Development Workshop, Seoul · Oral · Jul 2024", "SMS Annual Conference, Istanbul · Accepted · Oct 2024"], "presh": "Presentations"}, {"id": "recall", "l": "Recall disclosure", "t": "Product Problem or Company Problem? Recall Disclosure and External Evaluation", "w": "with Theresa S. Cho", "s": "Working paper", "q": "How product recall disclosure shapes external evaluation, in medical devices and robotics.", "tg": "s", "ic": "alert", "img": "assets/card_recall2.jpg", "k": "Recall Disclosure in Medical Devices and Robotics"}, {"id": "impact", "l": "SNU in Social Impact · regional innovation", "t": "SNU in Social Impact and Regional Innovation Clusters", "w": "Assisted Jonghoon Bae and Booyeol Kim", "tg": "ie", "x": [2], "ic": "leaf", "img": "assets/card_impact4.webp", "deck": ["assets/imp_p-02.jpg", "assets/imp_p-04.jpg", "assets/imp_p-09.jpg", "assets/imp_p-10.jpg", "assets/imp_p-20.jpg", "assets/imp_p-23.jpg", "assets/imp_p-29.jpg", "assets/imp_p-34.jpg", "assets/imp_p-36.jpg"], "dh": "Project portfolio", "abs": "Social-venture proposals for regions facing population decline, from SNU's international summer program on social entrepreneurship, alongside case studies built from interviews with East Asian entrepreneurs."}]}, {"h": "Conference presentations", "sub": "My first full paper, my M.S. thesis on ESG and crisis response, was selected for presentation at five conferences, from AOM in Chicago to SMS in Istanbul.", "photos": [{"src": "assets/talk_sms_present.jpg", "cap": "Presenting at the SMS Paper Development Workshop, Seoul"}, {"src": "assets/talk_sms_room.jpg", "cap": "SMS PDW session at SNU Business School, July 2024"}, {"src": "assets/talk_sms_pdw.jpg", "cap": "SMS Paper Development Workshop in Seoul, July 2024"}, {"src": "assets/talk_aom2024.jpg", "cap": "AOM Annual Meeting, Chicago, August 2024"}], "talks": [{"v": "SMS Annual Conference", "p": "Istanbul", "k": "Accepted", "y": "Oct 2024"}, {"v": "Academy of Management Annual Meeting", "p": "Chicago, IL", "k": "Oral", "y": "Aug 2024"}, {"v": "SMS Paper Development Workshop", "p": "Seoul", "k": "Oral", "y": "Jul 2024"}, {"v": "Korean Society of Strategic Management Conference", "p": "Seoul", "k": "Oral", "y": "Nov 2023"}, {"v": "6th Global Conference: ESG Management & Sustainability", "p": "Seoul", "k": "Poster", "y": "Nov 2023"}]}], "focus": ["Innovation strategy", "Regional innovation clusters", "Social impact", "Firm risk", "Text analysis"], "icon": "compass"}, {"key": "entrepreneur", "name": "AI EdTech Startup · AI Tutor · Co-founder", "title": "AI EdTech Startup", "sub": "AI Tutor\nCo-founder", "ab": "Startup", "head": "AI Edu Studio", "meta": "Co-founder", "intro": "Building on my background in English and Education, and on growing up around my family's education business, I designed, built, and launched Yappi, an interactive voice-based AI tutoring app for children's spoken English. After a pilot in kindergarten classrooms in Korea, it remains in use there.", "groups": [{"h": "Entrepreneurial Experience", "steps": [{"t": "Co-founded", "q": "AI Edu Studio, an AI English-education startup based in Seoul"}, {"t": "Designed · Built", "q": "Yappi, a voice AI tutor on large language models, for iOS and Android"}, {"t": "Launched", "q": "A pilot at an English kindergarten, where teachers used it in class"}], "sh": "The app", "vh": "Classroom pilot", "media": [{"k": "shot", "src": "assets/shot_freetalk-home.jpg", "alt": "Home screen: talk with an AI friend"}, {"k": "shot", "src": "assets/freetalk-chat.webp", "cap": "Free Talk: a voice conversation with an AI friend"}, {"k": "shot", "src": "assets/shot_scenario-list.jpg", "alt": "Role-play scenarios: restaurant, airport, school, store"}, {"k": "shot", "src": "assets/shot_storybook-reader.jpg", "alt": "Storybook reader"}, {"k": "shot", "src": "assets/pronunciation-feedback.webp", "cap": "Pronunciation feedback after reading aloud"}, {"k": "shot", "src": "assets/shot_storybook-list.jpg", "alt": "Storybook library"}, {"k": "video", "src": "assets/yappi_classroom.mp4", "poster": "assets/yappi_poster.jpg", "cap": "A child practices with Yappi while a teacher looks on"}, {"k": "img", "src": "assets/yappi_img_3008.jpg", "alt": "A teacher-led English class"}, {"k": "img", "src": "assets/yappi_img_3010.jpg", "alt": "Children reading in the classroom"}, {"k": "img", "src": "assets/yappi_img_3011.jpg", "alt": "One-on-one practice"}, {"k": "img", "src": "assets/yappi_img_3012.jpg", "alt": "Class with a classroom screen"}]}], "img": "assets/yappi_logo.jpg", "links": [{"t": "AI Edu Studio", "url": "https://aiedustudio.com/company"}, {"t": "Yappi", "url": "https://aiedustudio.com/"}], "img2": "assets/aies_logo_pad.jpg", "focus": ["LLM-based voice tutoring", "iOS and Android app", "Prototype to launch"], "icon": "rocket"}, {"key": "policy", "name": "KIET · Industrial Policy · Gov't Think Tank", "title": "KIET", "sub": "Industrial Policy\nGov't Think Tank", "ab": "KIET", "head": "Korea Institute for Industrial Economics and Trade", "meta": "Researcher", "intro": "Joint policy research with Korea's Ministry of Trade, Industry and Energy and Ministry of Economy and Finance.", "groups": [{"h": "Policy research", "cards": [{"id": "sfs", "t": "Sustainability for Survival: Strategies for Korean Battery Makers in the European Market", "w": "with Kyung In Hwang", "s": "KIET Industrial Economic Review, 2025", "tg": "spg", "ic": "battery", "img": "assets/card_eu_us_energy.jpg", "k": "EU Sustainability Rules and Korean Battery Makers", "abs": "How European sustainability regulation reshapes the competitive strategy of Korean battery makers.", "url": "https://ssrn.com/abstract=5132325", "ul": "SSRN", "more": ["KIET|https://www.kiet.re.kr/en/pub/ecoreviewDetailView?detail_no=1057"]}, {"id": "battery", "l": "Clean energy and battery policy", "t": "Policy Proposals in Response to Changes in Global Energy & Battery Industrial and Trade Policies", "s": "with Ministry of Trade, Industry and Energy, 2024", "tg": "sipg", "ic": "bolt", "img": "assets/card_battery_kr.jpg", "k": "Battery Tech Strategy amid Global Trade Shifts", "more": ["National Knowledge Information System|https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000015276&otpSeq=0"], "hu": "https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000015276&otpSeq=0", "hul": "National Knowledge Information System", "abs": "How shifts in U.S. and European industrial and trade policy reshape the clean energy and battery industries, with policy proposals for Korea.", "badge": "assets/motie_emblem.png", "badgeT": "Ministry of Trade,\nIndustry and Energy", "th": [58, 55, 1.15]}, {"id": "pohang", "l": "Pohang Valley Tech Hub", "t": "Innovation Strategy and Cluster Development in the Renewable Energy Industry: The Case of Pohang Valley Tech Hub", "s": "with Ministry of Trade, Industry and Energy, 2024", "tg": "i", "ic": "wind", "img": "assets/card_pohang_plan.jpg", "k": "Renewable Energy Innovation Cluster: Pohang Tech Hub", "abs": "Pohang grew into Korea’s steel city around POSCO’s Pohang Works in the Pohang National Industrial Complex, built under the 1970s heavy and chemical industrialization drive; the adjacent Pohang Steel Industrial Complex hosts the mid-sized and small processors that support it. Global overcapacity, carbon regulation, and tariff pressure are now forcing that base to restructure, and the city is building a second act in hydrogen-based steelmaking and battery materials. In 2023, the government designated the Yeongil Bay Industrial Complex and the Pohang Bluevalley National Industrial Complex as a national secondary-battery specialized complex. At Yeongil Bay, EcoPro and POSCO Future M have built cathode-materials plants, and the Pohang Convergence Technology Industrial District (Penta City), in the Daegu-Gyeongbuk Free Economic Zone, serves as the production base for Pohang’s special R&D zone.\n\nThis project, with the Ministry of Trade, Industry and Energy, examines how a cluster built around one heavy industry can develop an innovation strategy for renewable energy and battery materials, and the roles that anchor firms and regional support institutions play in that shift. For the project, I conducted site visits and interviews with Pohang Technopark, EcoPro, a leading maker of secondary-battery materials, and POSCO.", "badge": "assets/motie_emblem.png", "badgeT": "Ministry of Trade,\nIndustry and Energy"}]}], "focus": ["Economic, industrial, and trade policy", "Supply chains and economic security", "Semiconductors and batteries", "Regional tech hubs"], "kick": "Government Think Tank · Industrial Economics", "icon": "balance"}, {"key": "quant", "name": "Columbia · Quantitative Methods · Causal Inference", "title": "Columbia", "sub": "Quantitative Methods\nCausal Inference", "ab": "Columbia", "head": "Columbia University", "meta": "M.A. Quantitative Methods in the Social Sciences", "intro": "Research assistant at Columbia Business School and the Institute for Social and Economic Research and Policy (ISERP), working with Professors Lori Yue and Mabel Abraham.", "groups": [{"h": "Startups and the organization of work", "cards": [{"id": "fow", "l": "The Future of Work", "t": "Future of Work and Work Design: A Field Experiment on Work Arrangements in Digitally Mediated Jobs", "s": "M.A. thesis · Advisor: Laura Boudreau", "q": "Does a single line about how a job is designed change who engages with a startup's job posting?", "tg": "e", "x": [2], "ic": "home", "img": "assets/card_signal.jpg", "k": "Signaling Fit: How Startups Attract Software Engineers", "abs": "When a startup recruits an engineer, a single line about how the job is designed also tells candidates what kind of organization it is. In a field experiment with 991 early-career professionals invited to a Software Engineer I role, I test how that organizational signal shapes who engages at the first step of hiring, drawing on signaling theory and person–organization fit."}, {"id": "relc", "t": "Relational Contracts: Cooperation in Repeated Games", "w": "Assisted W. Bentley MacLeod", "q": "How do strategies such as tit-for-tat pay off in finite versus indefinite relationships?", "ic": "cycle", "img": "assets/card_relc_game.jpg", "abs": "Using experimental data on repeated prisoner’s dilemmas, compared how strategies such as tit-for-tat pay off in finite versus indefinite relationships."}]}, {"h": "Nationalism and corporate activism", "cards": [{"id": "nation", "l": "Organizational nationalism", "t": "Organizational nationalism in digital marketplaces", "q": "Why do small businesses turn to nationalist rhetoric in partisan digital marketplaces?", "tg": "ep", "ic": "flag", "img": "assets/card_nationalism.jpg", "w": "Assisted Lori Yue", "abs": "How nationalism shapes organizations and markets, using firm-level measures of rhetorical nationalism.", "role": "I collected data from online stores, ran text analysis on their content, and built the panel."}, {"id": "blm", "l": "Corporate activism after BLM 2020", "t": "Historical legacies and corporate activism after BLM 2020", "tg": "p", "ic": "speech", "img": "assets/card_blm.jpg", "q": "Why did some firms take a public stand after the 2020 Black Lives Matter protests while others did not?", "w": "Assisted Lori Yue, Soomin Cho, and Yixi Chen", "abs": "How the history of the places firms are rooted in shapes that choice.", "role": "I matched CEO demographic data with firm data to build the panel in R."}]}], "focus": ["Entrepreneurship", "Future of work", "Field experiments", "Causal inference", "Organizational theory"], "icon": "linechart"}, {"key": "research", "name": "HBS · AI & Tech Strategy · Political Economy", "title": "HBS", "sub": "AI & Tech Strategy\nPolitical Economy", "ab": "HBS", "head": "Harvard Business School", "meta": "Predoctoral Research Associate", "intro": "Working with Professors Andy Wu (Strategy), Ebehi Iyoha (Entrepreneurial Management), and Jaya Wen (Business, Government and the International Economy).", "groups": [{"h": "Frontier technology and advantage", "cards": [{"id": "clock", "t": "The Technology Clock: Expected Arrival and Investment Timing in Emerging Technologies", "s": "Proposal under review at Organization Science", "q": "When do firms expect a deep technology to arrive, and do they invest earlier when that date moves closer?", "tg": "sif", "l": "Technology Clock", "abs": "", "ic": "clock", "img": "assets/card_tech_clock.jpg", "th": [47, 52, 1.05]}, {"id": "foresight", "l": "Strategic Foresight", "t": "Knowledge Networks and Strategic Foresight in Emerging Technologies", "s": "Research in progress", "q": "Do knowledge networks that span interdependent technical fields help firms judge when an emerging technology will become commercially viable?", "tg": "sif", "ic": "network", "img": "assets/card_foresight_net.jpg", "th": [50, 50, 1], "abs": "In complex technologies, commercialization depends on progress across interdependent subsystems, yet specialists in one field often overestimate the importance of their own progress and overlook bottlenecks elsewhere. This project examines whether cross-domain brokerage, by connecting otherwise disconnected specialists, helps firms build architectural knowledge of how progress in one component interacts with constraints in another. It tests whether firms with more brokerage across interdependent domains bring their commercialization timelines forward more after advances that relax binding constraints than after other advances, linking earnings-call timelines to pre-event co-invention and R&D alliance networks and technical roadmaps, and tracing the timing and direction of subsequent hiring, patenting, and acquisitions."}, {"id": "config", "l": "Configuring AI", "t": "Configuring AI in Multinational Enterprises: Managerial Capabilities and the Gains from Adoption", "w": "with Ebehi Iyoha", "s": "Under review at Global Strategy Journal", "q": "Do AI gains depend on where AI workers sit relative to managers?", "tg": "sifg", "x": [0], "abs": "Examines how multinational firms combine AI expertise with existing managerial capabilities. Using workforce and financial data on manufacturing multinationals, the study asks whether the gains from AI adoption depend on where AI employees are located relative to managers, linking the geographic configuration of new capabilities to firm performance.", "ic": "globe", "img": "assets/card_config_circuit.jpg", "th": [50, 50, 0.7]}, {"id": "bubble", "l": "The AI Bubble", "t": "The AI Bubble", "w": "with Andy Wu", "s": "Research paper in progress; HBR article in preparation", "q": "Do AI developers' financing and scaling strategies weaken the industry's appropriability regime?", "tg": "sf", "x": [0], "ic": "network", "img": "assets/card_ai_bubble.jpg", "th": [50, 50, 1], "abs": "Argues that AI developers' financing and scaling strategies weaken the industry's appropriability regime through knowledge leakage. Weak intellectual property, public data, and mobile researchers make frontier models easy to imitate, so model builders struggle to capture the value they create, while chip suppliers and firms that build complements around the models gain."}, {"id": "wars", "t": "AI Wars: Competition and Partnerships in the AI Industry", "w": "Assisting Andy Wu", "s": "Research in progress", "q": "How do competition and strategic partnerships shape the AI industry?", "tg": "sf", "x": [0], "ic": "network", "img": "assets/card_wars.jpg", "l": "AI Wars", "th": [51, 62, 0.85], "abs": "Competition and strategic partnerships across the AI industry, for the HBS case AI Wars (2026), including a visualization of Nvidia's circular financing."}, {"id": "africa", "t": "RADIA: Research on AI Diffusion and Innovation in Africa", "w": "Assisting Ebehi Iyoha and Abdoulaye Ndiaye", "q": "How African firms adopt and build with AI, and what slows its diffusion.", "tg": "iefg", "ic": "map", "img": "assets/card_africa_net.jpg", "l": "RADIA", "abs": "A research initiative on how African firms adopt and build with AI: which startups and enterprises use AI to solve industry problems, how deeply and how early firms of different sizes adopt it, how adoption shows up in sales, profits, and wage premiums, and how the pull of AI talent toward firms abroad and gaps in skills, networks, and financing slow diffusion. Combines firm surveys with workforce data on African professionals.", "th": [47, 50, 0.85], "s": "Research in progress"}, {"id": "returning", "l": "Scientist mobility", "t": "Scientist Mobility and Recombination of Expertise", "q": "When scientists trained in the U.S. return to Chinese institutions, do their new colleagues follow the newcomers' agendas, or use the newcomers' methods on problems they were already working on?", "tg": "i", "ic": "swap", "img": "assets/card_frontier_tech.jpg", "abs": "Tracing 563 life scientists who returned from U.S. to Chinese institutions between 1996 and 2021 and the 311 institutions they joined, the project compares how the methods each returnee brought spread among existing researchers with how equally rare methods the returnee did not bring spread.", "s": "Research in progress", "th": [50, 50, 1]}]}, {"h": "Geopolitics and the direction of innovation", "cards": [{"id": "cic", "l": "Critical Inputs", "t": "Critical Input Control and Technological Leadership", "q": "When does control of an input a whole technology depends on, like the memory chips behind AI, become leadership in that technology?", "tg": "ifgp", "x": [3], "abs": "Asks when control of an input that an entire technology depends on, such as the high-bandwidth memory Korean firms supply to the AI industry, becomes leadership in that technology. Against the prevailing view that such suppliers gain most by selling to every downstream producer, the study hypothesizes that they integrate forward, as BYD moved from batteries into cars, only when the input’s margin falls below the value they can capture downstream and they already hold the complementary assets the downstream technology requires. U.S. export controls on advanced chips (2022) and high-bandwidth memory (2024), which cut some suppliers’ sales to China more than others’, provide the variation to compare downstream investment, acquisitions, and patenting.", "ic": "chip", "img": "assets/card_wars_chip.jpg", "th": [60, 46, 1.3], "s": "Research proposal"}, {"id": "svm", "l": "State vs. Market", "t": "State vs. Market-Oriented Innovation", "w": "Assisting Jaya Wen and Todd Lensman", "q": "What shapes where firms direct innovation?", "tg": "ipg", "x": [3], "abs": "Studies how market incentives and state priorities shape the direction of firms’ innovation, with evidence from China.", "ic": "balance", "img": "assets/card_svm_globe.jpg", "th": [49, 45, 1], "s": "Research in progress"}, {"id": "ideology", "l": "SMB Tariff", "t": "Trading on Ideology in the 2025 Trade War", "w": "Assisting David Atkin, Zoe Cullen, and Ebehi Iyoha", "q": "How owners' politics shape sourcing under tariffs.", "tg": "sipg", "x": [3, 4], "ic": "ship", "img": "assets/card_reroute.jpg", "abs": "How does an owner's political orientation shape a small business's response to tariffs? Linking firms' trade records with owners' political data, the project compares sourcing before and after the 2025 tariffs with difference-in-differences and event-study designs, asking whether firms switch suppliers, shift sourcing countries, or absorb costs differently depending on their owners' ideology.", "th": [74, 50, 1], "s": "Research in progress"}]}, {"h": "Entrepreneurial bets under uncertainty", "cards": [{"id": "moats", "t": "Proprietary AI and the Durability of Startup Advantage", "s": "Proposal under review at Organization Science", "q": "Does building AI in-house still confer an advantage once comparable models can be bought?", "tg": "sef", "x": [2], "l": "AI Moats", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7818820", "ul": "SSRN", "abs": "Asks whether building AI in-house still confers advantage once comparable capabilities can be bought from a few foundation-model providers, as they could after ChatGPT’s release. Language models read the pre-ChatGPT archived websites of more than 60,000 startups founded in 2017–2020 to identify those that claimed proprietary models, data, and customer relationships. Linking these measures to funding and hiring records, the study compares startups that built their own models with those that relied on external technology, before and after ChatGPT, across markets where foundation models can perform more or less of a startup’s core work.", "ic": "moat", "img": "assets/card_export.jpg", "th": [50, 50, 1]}, {"id": "cc", "l": "Commitment Compass", "t": "Commitment under Uncertainty: Experimental Evidence on Entrepreneurial Opportunity Development", "w": "with Ebehi Iyoha, Reza Satchu", "q": "When do founders and investors stop paying to keep weaker options open?", "tg": "ief", "ic": "compass", "img": "assets/card_cc.jpg", "abs": "Real options logic prizes flexibility, yet in many ventures commitment compounds. The longer one stays with a path, the more it pays, while every option kept alive has a cost and eventually expires. This project studies when people stop paying to keep weaker options open and commit to the option their experience supports, using an incentivized game with compounding and expiring options, and tests in a two-wave online experiment whether personalized feedback improves follow-through. The setting speaks to founders choosing among ideas and investors deciding when to stop funding a bet.", "th": [39, 39, 1.35], "s": "Research in progress"}, {"id": "projection", "t": "Entrepreneurial Projection Strategy", "w": "Assisting Andy Wu and Aticus Peterson", "q": "How startups use revenue projections to establish credibility.", "tg": "e", "ic": "trend", "img": "assets/card_projection.jpg", "s": "Research in progress", "abs": "Why do revenue projections that investors know are speculative still shape how they evaluate startups? The project argues that entrepreneurs build credibility by grounding projections in disclosed assumptions, such as costs and risks, and by calibrating them against peer startups.", "role": "I built and ran the online human-coding and expert-rating studies, in Qualtrics and Prolific, that classify each venture’s industry and rate business plan quality.", "th": [50, 50, 1]}]}], "focus": ["AI and frontier technology", "Trade and export controls", "Entrepreneurship", "Emerging markets"], "icon": "atom", "rows": true}], "links": [{"a": 5, "b": 2, "bend": 0, "text": "Building an AI product → studying AI advantage"}, {"a": 2, "b": 1, "bend": 0, "text": "Studying entrepreneurs → becoming one"}, {"a": 1, "b": 4, "bend": 0, "text": "Strategy research → causal methods"}, {"a": 4, "b": 0, "bend": 0, "text": "Business questions → causal evidence"}, {"a": 0, "b": 3, "bend": 0, "text": "Firms' digital transformation → national industrial policy"}, {"a": 3, "b": 5, "bend": 0, "text": "Supply chains → tariffs and export controls"}, {"a": 5, "b": 1, "bend": -0.12, "text": "Firm strategy → technology strategy"}, {"a": 1, "b": 0, "bend": -0.12, "text": "Digital transformation → firm strategy"}, {"a": 0, "b": 5, "bend": -0.12, "text": "Advising tech firms → studying them"}, {"a": 2, "b": 4, "bend": -0.12, "text": "Remote and hybrid learning → remote and hybrid work", "aux": true}, {"a": 4, "b": 3, "bend": -0.12, "text": "Policy questions → causal methods", "aux": true}, {"a": 3, "b": 2, "bend": -0.12, "text": "One firm → whole industries", "aux": true}, {"a": 5, "b": 4, "bend": 0, "text": "Causal inference → trade data at scale", "aux": true}, {"a": 1, "b": 3, "bend": 0, "text": "Regulation and firms", "aux": true}, {"a": 0, "b": 2, "bend": 0, "text": "Advising startups → founding one", "aux": true}], "hexOrder": [5, 2, 1, 4, 0, 3], "center": "", "centerKick": "", "icons": {"brief": "<rect x=\"3.5\" y=\"7.5\" width=\"17\" height=\"12\" rx=\"2\"/><path d=\"M9 7.5V5.5h6v2M3.5 12.5h17\"/>", "compass": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M15.5 8.5l-2 5-5 2 2-5z\"/>", "rocket": "<path d=\"M12 3c3.2 2.2 4.8 5.6 4.5 9.6L14 15h-4l-2.5-2.4C7.2 8.6 8.8 5.2 12 3z\"/><circle cx=\"12\" cy=\"9.5\" r=\"1.6\"/><path d=\"M9.6 15.2 8 19.5l2.6-1.6M14.4 15.2 16 19.5l-2.6-1.6M7.5 12.6 4.5 14l1.2 2.8M16.5 12.6l3 1.4-1.2 2.8\"/>", "balance": "<path d=\"M12 4v16M7 20h10M4 7h16\"/><path d=\"M6 7l-3 6a3 3 0 0 0 6 0zM18 7l-3 6a3 3 0 0 0 6 0z\"/>", "linechart": "<path d=\"M4 20V4M4 20h16\"/><path d=\"M7 15.5l4-4.5 3 3 5.5-6.5\"/>", "atom": "<circle cx=\"12\" cy=\"12\" r=\"1.6\"/><ellipse cx=\"12\" cy=\"12\" rx=\"9\" ry=\"3.6\"/><ellipse cx=\"12\" cy=\"12\" rx=\"9\" ry=\"3.6\" transform=\"rotate(60 12 12)\"/><ellipse cx=\"12\" cy=\"12\" rx=\"9\" ry=\"3.6\" transform=\"rotate(120 12 12)\"/>"}, "tabs": ["research", "policy", "entrepreneur", "quant", "strategy", "consulting"], "dx": {"items": [{"go": "config", "key": "cfg"}, {"go": "ideology", "key": "smb"}, {"go": "cc", "key": "cc"}, {"go": null, "key": "erpt"}, {"go": "moats", "key": "ml"}, {"go": "moats", "key": "moatsnet"}, {"go": "africa", "key": "radia"}, {"go": "svm", "key": "neighbor"}, {"go": null, "key": "campus"}]}};
   var box=document.querySelector('.hxs');if(!box)return;
   var Q=function(s){return box.querySelector(s)};
   var SVGNS='http://www.w3.org/2000/svg';
@@ -622,6 +861,177 @@ h3 a.fac{color:inherit;text-decoration:underline;text-decoration-thickness:1px;t
   function ctr(s){return esc(s).replace(/\*([^*]+)\*/g,'<b>$1</b>').replace(/\n/g,'<br>')}
   var ILK=/\s*(?:·\s*)?\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
   function plain(t){return String(t||'').replace(ILK,'').trim()}
+
+  /* ---- area pages under the map: ported from the current site ---- */
+  var ICONS={
+ clock:['Clock','<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'],
+ moat:['Castle','<path d="M4 20V10h3V7h2v3h2V7h2v3h2V7h2v3h3v10z"/><path d="M10 20v-4.5a2 2 0 0 1 4 0V20"/>'],
+ balance:['Scale','<path d="M12 4v16M7 20h10M4 7h16"/><path d="M6 7l-3 6a3 3 0 0 0 6 0zM18 7l-3 6a3 3 0 0 0 6 0z"/>'],
+ lock:['Lock','<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'],
+ ship:['Ship','<path d="M3 15h18l-2.5 5h-13z"/><path d="M6 15V9h12v6"/><path d="M10 9V5h4v4"/>'],
+ speech:['Speech','<path d="M4 5h16v10h-9l-5 4v-4H4z"/>'],
+ chip:['Chip','<rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>'],
+ factory:['Factory','<path d="M3 20V11l5 3v-3l5 3v-3l5 3V5h3v15z"/>'],
+ rocket:['Rocket','<path d="M12 3c3.2 2.2 4.8 5.6 4.5 9.6L14 15h-4l-2.5-2.4C7.2 8.6 8.8 5.2 12 3z"/><circle cx="12" cy="9.5" r="1.6"/><path d="M9.6 15.2 8 19.5l2.6-1.6M14.4 15.2 16 19.5l-2.6-1.6M7.5 12.6 4.5 14l1.2 2.8M16.5 12.6l3 1.4-1.2 2.8"/>'],
+ globe:['Globe','<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3 3.2 3 13.8 0 17M12 3.5c-3 3.2-3 13.8 0 17"/>'],
+ route:['Return arrow','<path d="M5 18h10a4 4 0 0 0 0-8H7"/><path d="M10 7l-3 3 3 3"/>'],
+ check:['Magnifier','<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/><path d="M8.5 11.2l1.8 1.8 3.2-3.6"/>'],
+ atom:['Atom','<circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/>'],
+ compass:['Compass','<circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>'],
+ network:['Network','<circle cx="6" cy="7" r="2.2"/><circle cx="18" cy="7" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M8.2 7h7.6M7.1 9l3.8 7M16.9 9l-3.8 7"/>'],
+ flask:['Flask','<path d="M9.5 3h5M10.5 3v6.2L5.2 18.4A1.8 1.8 0 0 0 6.8 21h10.4a1.8 1.8 0 0 0 1.6-2.6L13.5 9.2V3"/><path d="M7.6 15h8.8"/>'],sparkle:['Sparkle','<path d="M11 4c.7 4.6 2.9 6.8 7.5 7.5-4.6.7-6.8 2.9-7.5 7.5-.7-4.6-2.9-6.8-7.5-7.5C8.1 10.8 10.3 8.6 11 4z"/><path d="M18.5 2.5c.25 1.5 1 2.25 2.5 2.5-1.5.25-2.25 1-2.5 2.5-.25-1.5-1-2.25-2.5-2.5 1.5-.25 2.25-1 2.5-2.5z"/>'],spark:['Spark','<path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/>'],
+ dot:['Dot','<circle cx="12" cy="12" r="4"/>'],
+ flag:['Flag','<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'],
+ search:['Search','<circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/>'],
+ cloud:['Cloud','<path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.2 9.1 4.5 4.5 0 0 0 7 18z"/>'],
+ brief:['Briefcase','<rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V5.5h6v2M3.5 12.5h17"/>'],
+ shield:['Shield','<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/>'],
+ alert:['Warning','<path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h.01"/>'],
+ city:['City','<path d="M3 21h18M5 21V9h5v12M10 21V4h7v17M17 21v-8h3v8"/><path d="M7 12h1M7 15h1M13 8h1M13 11h1M13 14h1"/>'],
+ leaf:['Leaf','<path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19l8-8"/>'],
+ mic:['Microphone','<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/>'],
+ school:['School','<path d="M3 10l9-6 9 6"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/>'],
+ battery:['Battery','<rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10.5v3"/><path d="M11 9l-2 3h4l-2 3"/>'],
+ bolt:['Bolt','<path d="M13 3L5 13h6l-1 8 8-10h-6z"/>'],
+ wind:['Wind turbine','<circle cx="12" cy="9" r="1.3"/><path d="M12 7.7V3M13.1 9.7l4.1 2.4M10.9 9.7l-4.1 2.4M12 10.3V21M9 21h6"/>'],
+ link:['Chain link','<path d="M9.5 14.5l5-5"/><path d="M11 6.5l1.5-1.5a4 4 0 0 1 5.7 5.7L16.7 12M13 17.5L11.5 19a4 4 0 0 1-5.7-5.7L7.3 12"/>'],
+ doc:['Document','<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>'],
+ home:['House','<path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-6h4v6"/>'],
+ people:['People','<circle cx="9" cy="8" r="3"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 18.5"/>'],
+ cycle:['Cycle','<path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9"/><path d="M18.5 3.5v4h-4M5.5 20.5v-4h4"/>'],
+ chart:['Bar chart','<path d="M4 20V4M4 20h16"/><path d="M8 17v-5M12.5 17V8M17 17V5"/>'],
+ linechart:['Line chart','<path d="M4 20V4M4 20h16"/><path d="M7 15.5l4-4.5 3 3 5.5-6.5"/>'],
+ trend:['Rising line','<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>'],
+ map:['Map','<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/>'],
+ swap:['Two-way arrows','<path d="M4 8h14l-3-3M20 16H6l3 3"/>']
+};
+var NBP=['Columbia Business School','Harvard Business School','Seoul National University','Lori Yue','Mabel Abraham','Andy Wu','Ebehi Iyoha','Jaya Wen','AI Edu Studio','Ministry of Economy and Finance','Ministry of Trade, Industry and Energy','Google Cloud','Kia Global','digital transformation','corporate restructuring','antitrust strategy'];
+var STORE_IC='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>';
+
+  var RMQ=RM,KEY={};HX.areas.forEach(function(a,i){KEY[a.key]=i});
+  function htabsHTML(){return '<nav class="htabs" aria-label="Background areas">'+tabOrder().map(function(i){var a=HX.areas[i];return '<button type="button" class="htab" data-htab="'+i+'" aria-pressed="'+(sel===i)+'" style="'+cv(i)+'"><i class="hx"></i>'+esc(a.ab||a.title)+'</button>'}).join('')+'</nav>'}
+
+
+function tabOrder(){var o=(HX.tabs||[]).map(function(k){return KEY[k]}).filter(function(i){return i!=null&&HX.areas[i]});HX.areas.forEach(function(a,i){if(o.indexOf(i)<0)o.push(i)});return o}
+
+function areaHeadHTML(a,i){var k=akw(a);return '<header class="hhead" style="'+cv(i)+';--fc:var(--t'+i+')">'+(k?'<p class="fkick hk">'+esc(k)+'</p>':'')+'<h3>'+esc(a.head||a.name||'')+'</h3>'+(a.meta?'<p class="hmeta">'+esc(a.meta)+'</p>':'')+(a.intro||a.link?'<p class="hintro">'+nbp(esc(a.intro||''))+(a.link?' <a href="'+esc(a.link)+'" target="_blank" rel="noopener">'+esc(a.lt||hostOf(a.link))+' ↗</a>':'')+'</p>':'')+focusHTML(a)+'</header>'}
+
+function brandHTML(a){
+  var ls=(a.links||[]).filter(function(l){return l&&l.url});
+  var logos=[];if(a.img2)logos.push({src:a.img2,cls:'alogo alogo-d'});if(a.img)logos.push({src:a.img,cls:'alogo'});
+  if(!logos.length&&!ls.length)return '';
+  var h=logos.map(function(g,k){var l=ls[k],img='<img class="'+g.cls+'" src="'+esc(g.src)+'" alt="'+esc((l&&l.t)||a.head||'')+'">';return l?'<a class="alogoa" href="'+esc(l.url)+'" target="_blank" rel="noopener" title="'+esc(l.t||hostOf(l.url))+'">'+img+'</a>':img}).join('');
+  var extra=ls.slice(logos.length);
+  return '<div class="abrand">'+h+(extra.length?'<span class="alinks">'+extra.map(function(l){return '<a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.t||hostOf(l.url))+' ↗</a>'}).join('')+'</span>':'')+'</div>';
+}
+
+function groupsHTML(i){
+  var a=HX.areas[i],h='';
+  a.groups.forEach(function(g,gi){
+    h+='<div class="agrp" data-g="'+gi+'" style="--fc:var(--t'+i+')">'+(g.split?'':'<h3>'+esc(g.h)+'</h3>');
+    if(g.steps&&g.steps.length)h+='<ol class="steps" style="'+cv(i)+'">'+g.steps.map(function(st){return '<li><b>'+esc(st.t||'')+'</b>'+(st.q?'<span>'+esc(st.q)+'</span>':'')+'</li>'}).join('')+'</ol>';
+    if(g.chips&&g.chips.length)h+='<div class="chips">'+g.chips.map(function(ch){return '<span class="tag" style="'+cv(i)+'">'+esc(ch)+'</span>'}).join('')+'</div>';
+    if((g.media&&g.media.length)||(g.stores&&g.stores.length))h+='<div style="'+cv(i)+'">'+mediaHTML(g)+'</div>';
+    if(g.sub)h+='<p class="gsub">'+esc(g.sub)+'</p>';
+    if(g.photos&&g.photos.length)h+='<div class="pgal">'+g.photos.map(function(ph){return '<figure><img src="'+esc(ph.src)+'" alt="'+esc(ph.cap||'')+'" loading="lazy">'+(ph.cap?'<figcaption>'+esc(ph.cap)+'</figcaption>':'')+'</figure>'}).join('')+'</div>';
+    if(g.talks&&g.talks.length)h+='<ul class="talks" style="'+cv(i)+'">'+g.talks.map(function(t){return '<li><span class="tkd">'+esc(t.y||'')+'</span><span class="tkx">'+esc(t.v)+(t.p?'<span class="tkp">'+esc(t.p)+'</span>':'')+'</span></li>'}).join('')+'</ul>';
+    if(g.cards&&g.cards.length&&g.split){var k=0,col=1;h+='<div class="cards splitg">'+g.split.map(function(sp){var hh='<h3 class="sgh" style="grid-column:'+col+' / span '+sp.n+'">'+esc(sp.h)+'</h3>'+g.cards.slice(k,k+sp.n).map(function(c){return cardHTML(c,i)}).join('');k+=sp.n;col+=sp.n;return hh}).join('')+'</div>'}
+    else if(g.cards&&g.cards.length&&a.mix){var isRA=function(c){return /^assist/i.test(c.w||'')},own=g.cards.filter(function(c){return !isRA(c)}),ra=g.cards.filter(isRA),sp=3-(own.length%3);
+      h+='<div class="cards rowc">'+own.map(function(c){return cardHTML(c,i)}).join('')+(ra.length?'<div class="rablock s'+sp+'"><p class="rah">Research assistance</p><div class="plist">'+ra.map(function(c){return prowHTML(c,i)}).join('')+'</div></div>':'')+'</div>'}
+    else if(g.cards&&g.cards.length)h+=(a.compact||g.compact)?'<div class="plist'+(g.compact?' pl2':'')+'">'+g.cards.map(function(c){return prowHTML(c,i)}).join('')+'</div>':'<div class="cards'+(a.rows?' rowc" style="--n:'+Math.max.apply(null,a.groups.map(function(x){return (x.cards||[]).length})):'')+'">'+g.cards.map(function(c){return cardHTML(c,i)}).join('')+'</div>';
+    h+='</div>';
+  });
+  var dk=[];a.groups.forEach(function(g){(g.cards||[]).forEach(function(c){if(c.deck&&c.deck.length)dk.push(c)})});
+  if(dk.length)h+='<div class="agrp" style="--fc:var(--t'+i+')"><h3>Slides</h3><div class="decks">'+dk.map(function(c){return deckHTML(c,i)}).join('')+'</div></div>';
+  return h;
+}
+
+function mediaHTML(g){
+  var h='';
+  var vids=(g.media||[]).filter(function(m){return m.k==='video'});
+  if(vids.length){
+    var shots=g.media.filter(function(m){return m.k==='shot'}),rest=g.media.filter(function(m){return m.k!=='video'&&m.k!=='shot'}),inrow=shots.length>0;
+    var feat='<div class="mfeat'+(rest.length?' has-side':'')+'">'+vids.slice(0,1).map(function(m){return '<figure class="mv"><video controls playsinline preload="metadata"'+(m.poster?' poster="'+esc(m.poster)+'"':'')+' src="'+esc(m.src)+'"></video></figure>'+(m.cap?'<p class="mvcap">'+esc(m.cap)+'</p>':'')}).join('')+
+      (rest.length?'<div class="mside">'+(inrow?'':'<p class="mrefh">Photos from the pilot</p>')+'<div class="mrefs" style="grid-template-rows:repeat('+rest.length+',minmax(0,1fr))">'+rest.map(function(m){return '<div class="mref"><img src="'+esc(m.src)+'" alt="'+esc(m.alt||m.cap||'')+'" loading="lazy"></div>'}).join('')+'</div></div>':'')+'</div>';
+    if(inrow)h+='<div class="mxrow"><div class="mapp"><p class="mlab">'+esc(g.sh||'The app')+'</p><div class="mshots">'+shots.map(function(m){return '<div class="phone"><img src="'+esc(m.src)+'" alt="'+esc(m.alt||m.cap||'')+'" loading="lazy"></div>'}).join('')+'</div></div><div class="mpilot"><p class="mlab">'+esc(g.vh||'Classroom pilot')+'</p>'+feat+'</div></div>';
+    else h+=feat;
+  }
+  else if(g.media&&g.media.length)h+='<div class="mgal">'+g.media.map(function(m){
+    var cap=m.cap?'<figcaption>'+esc(m.cap)+'</figcaption>':'';
+    if(m.k==='video')return '<figure class="mv"><video controls playsinline preload="metadata"'+(m.poster?' poster="'+esc(m.poster)+'"':'')+' src="'+esc(m.src)+'"></video>'+cap+'</figure>';
+    if(m.k==='shot')return '<figure class="ms"><div class="phone"><img src="'+esc(m.src)+'" alt="'+esc(m.alt||m.cap||'')+'" loading="lazy"></div>'+cap+'</figure>';
+    return '<figure class="mp"><img src="'+esc(m.src)+'" alt="'+esc(m.alt||m.cap||'')+'" loading="lazy">'+cap+'</figure>';
+  }).join('')+'</div>';
+  if(g.stores&&g.stores.length)h+='<div class="stores">'+g.stores.map(function(s){var inner=STORE_IC+'<span><small>'+esc(s.s||'')+'</small><b>'+esc(s.t||'')+'</b></span>';return s.url?'<a class="store" href="'+esc(s.url)+'" target="_blank" rel="noopener">'+inner+'</a>':'<span class="store">'+inner+'</span>'}).join('')+'</div>';
+  return h;
+}
+
+function cardHTML(c,ci){
+  return '<article class="card" id="card-'+esc(c.id)+'" style="'+cv(ci)+'"><div class="art'+(c.split?' asplit':'')+'">'+(c.split?splitHTML(c.split):c.vid?vidTag(c.vid,c.vpo||c.img,c.valt):c.img?'<img src="'+esc(c.img)+'" alt="" loading="lazy">':art(c.id,ci,c.ic))+(c.badge?'<span class="abadge"><img src="'+esc(c.badge)+'" alt="" loading="lazy">'+(c.badgeT?'<span>'+esc(c.badgeT).replace(/\n/g,'<br>')+'</span>':'')+'</span>':'')+'</div><div class="cb"><h4>'+esc(c.k||c.t)+'</h4>'+(c.k?'<p class="ft">'+esc(c.t)+'</p>':'')+(wFace(c)?'<p class="w">'+esc(wFace(c))+'</p>':'')+(c.s?'<p class="w'+(/^(project )?with /i.test(c.s)?' pl':'')+'"><em>'+sHTML(c.s)+'</em></p>':'')+pwHTML(c)+qHTML(c)+raHTML(c)+descHTML(c)+(dxHas(c.id)?'<p class="cdx"><a class="cdxb" href="'+LIVE+'data">📊 See the data →</a></p>':'')+((c.url||(c.more&&c.more.length))?'<div class="lks">'+(c.lp?'<span class="lkp">'+esc(c.lp)+':</span>':'')+(c.url?'<a class="lk" href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.ul||hostOf(c.url))+' ↗</a>':'')+moreHTML(c)+'</div>':'')+'</div></article>';
+}
+
+function art(id,ci,ic){
+  var r=rng(String(id)),w=320,h=140,s=15,dx=s*1.5,dy=s*1.732,out='',cx=w*(.25+r()*.5),cy=h*(.3+r()*.4),rad=40+r()*60;
+  if(ic&&ICONS[ic]){cx=w/2;cy=h/2;rad=110}
+  for(var col=-1;col*dx<w+s;col++){for(var row=-1;row*dy<h+s;row++){
+    var x=col*dx,y=row*dy+(col%2?dy/2:0),d=Math.hypot(x-cx,y-cy),p=Math.max(0,1-d/rad)+r()*.35;
+    if(p<.3)continue;var op=p>1?1:p>.75?.85:p>.5?.55:.28;
+    var pts=[[x-s,y],[x-s/2,y-dy/2],[x+s/2,y-dy/2],[x+s,y],[x+s/2,y+dy/2],[x-s/2,y+dy/2]].map(function(q){return q[0].toFixed(1)+','+q[1].toFixed(1)}).join(' ');
+    out+='<polygon points="'+pts+'" fill="var(--'+(p>.9?'t':'c')+ci+')" fill-opacity="'+op+'" stroke="var(--paper)" stroke-width="1.5"/>';
+  }}
+  if(ic&&ICONS[ic])out+='<circle cx="'+w/2+'" cy="'+h/2+'" r="40" fill="var(--paper)"/><g transform="translate('+(w/2-27)+' '+(h/2-27)+') scale(2.25)" fill="none" stroke="var(--t'+ci+')" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+ICONS[ic][1]+'</g>';
+  return '<svg viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+out+'</svg>';
+}
+
+function prowHTML(c,ci){
+  var meta=[];if(wFace(c))meta.push('<span>'+esc(wFace(c))+'</span>');if(c.s)meta.push('<em>'+sHTML(c.s)+'</em>');
+  var lks=(c.url||(c.more&&c.more.length))?'<div class="lks">'+(c.lp?'<span class="lkp">'+esc(c.lp)+':</span>':'')+(c.url?'<a class="lk" href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.ul||hostOf(c.url))+' ↗</a>':'')+moreHTML(c)+'</div>':'';
+  return '<article class="prow" id="card-'+esc(c.id)+'" style="'+cv(ci)+'"><div class="pth">'+(c.vid?vidTag(c.vid,c.vpo||c.img,c.valt):c.img?'<img src="'+esc(c.img)+'" alt="" loading="lazy">':art(c.id,ci,c.ic))+'</div><div class="pbd"><h4>'+esc(c.k||c.t)+'</h4>'+(c.k?'<p class="ft">'+esc(c.t)+'</p>':'')+(meta.length?'<p class="pm">'+meta.join('<i aria-hidden="true">·</i>')+'</p>':'')+pwHTML(c)+qHTML(c)+raHTML(c)+descHTML(c)+lks+'</div></article>';
+}
+
+function splitHTML(f){return '<div class="spl" role="img" aria-label="'+esc(f.root+': '+f.kids.map(function(k){return k.n+', '+k.d}).join('; '))+'"><div class="spr"><b>'+esc(f.root)+'</b>'+(f.rs?'<i>'+esc(f.rs)+'</i>':'')+'</div><span class="spc" aria-hidden="true"></span><ul class="spk">'+f.kids.map(function(k){return '<li'+(k.hi?' class="hi"':'')+'><b>'+esc(k.n)+'</b><i>'+esc(k.d)+'</i></li>'}).join('')+'</ul></div>'}
+
+function deckHTML(c,i){
+  var t=c.dh||'Slides';
+  return '<div class="deck" style="'+cv(i)+'"><div class="dtop"><h4>'+esc(t)+'</h4><span class="dn">'+esc(c.l||c.t)+'</span></div><div class="dscroll" tabindex="0" role="region" aria-label="'+esc(t)+'">'+c.deck.map(function(src,k){return '<img src="'+esc(src)+'" alt="Slide '+(k+1)+'" loading="lazy">'}).join('')+'</div></div>';
+}
+
+function sHTML(t){t=String(t||'');var re=new RegExp(ILK.source,'g'),out='',last=0,m;while((m=re.exec(t))){out+=esc(t.slice(last,m.index))+esc(m[0].slice(0,m[0].indexOf('[')))+'<a class="ilk" href="'+esc(m[2])+'" target="_blank" rel="noopener">'+esc(m[1])+' ↗</a>';last=m.index+m[0].length}return out+esc(t.slice(last))}
+
+function descHTML(c){var q='',a=(c.abs?String(c.abs).split(/\n\s*\n/).map(function(x){return '<p>'+esc(x.trim())+'</p>'}).join(''):'')+(c.role?'<p class="ra">'+esc(c.role)+'</p>':'');return (q||a)?'<details class="abs cdesc"><summary aria-label="Description" title="Description"></summary>'+q+a+'</details>':''}
+
+function moreHTML(c){return (c.more||[]).map(function(s){var p=String(s).split('|'),t=p.length>1?p[0].trim():'',u=(p.length>1?p.slice(1).join('|'):p[0]).trim();return /^https?:\/\//.test(u)?'<a class="lk" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t||hostOf(u))+' ↗</a>':''}).join('')}
+
+function vidTag(src,poster,alt){return '<video src="'+esc(src)+'"'+(poster?' poster="'+esc(poster)+'"':'')+' muted loop playsinline preload="metadata"'+(RMQ?' controls':' autoplay')+(alt?' aria-label="'+esc(alt)+'"':' aria-hidden="true"')+'></video>'}
+
+function pwHTML(c){var l=(c.pw||[]).filter(function(x){return String(x).trim()});return l.length?'<p class="mins">'+l.map(function(x){return '<span class="mtag">with '+esc(x)+'</span>'}).join('')+'</p>':''}
+
+function rng(seed){var h=2166136261;for(var i=0;i<seed.length;i++){h^=seed.charCodeAt(i);h=Math.imul(h,16777619)}return function(){h^=h<<13;h^=h>>>17;h^=h<<5;return((h>>>0)%10000)/10000}}
+
+function focusHTML(a){return a.focus&&a.focus.length?'<div class="hfocus" aria-label="Focus areas">'+a.focus.map(function(f){return '<span>'+esc(f)+'</span>'}).join('')+'</div>':''}
+
+function akw(a){return a.kick?String(a.kick):String(a.sub||'').split('\n').map(function(x){return x.trim()}).filter(Boolean).join(' · ')}
+
+
+
+function nbp(t){NBP.forEach(function(x){var e=esc(x);t=t.split(e).join('<span class="nw">'+e+'</span>')});return t}
+
+function dxItemFor(id){return ((HX.dx&&HX.dx.items)||[]).filter(function(x){return x.go===id&&x.key})[0]||null}
+
+
+
+function isRA(c){return /^(research assistan|assist(ed|ing)\b)/i.test(String(c.w||'').trim())}
+
+function hostOf(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return u||''}}
+
+function qHTML(c){return c.q?'<p class="cq">'+esc(c.q)+'</p>':''}
+
+function dxHas(id){return !!dxItemFor(id)}
+
+function wFace(c){return c.w||''}
+
+function raHTML(c){return ''}
+
 
   var stage=Q('#stage'),layer=Q('#layer'),gRing=Q('#gRing'),gKite=Q('#gKite'),grads=Q('#grads'),walker=Q('#walker'),tip=Q('#tip'),panel=Q('#hxpanel');
   var W=0,H=660,mobile=false,tw=166,th=144;
@@ -691,18 +1101,15 @@ h3 a.fac{color:inherit;text-decoration:underline;text-decoration-thickness:1px;t
   function renderPanel(i){
     if(i===null){panel.hidden=true;panel.innerHTML='';return}
     var a=HX.areas[i];
-    var h='<div class="hxp" style="--vc:var(--c'+i+')"><div class="hxp-top"><div><p class="hxp-k">'+esc(a.title)+'</p><h3>'+esc(a.head||a.title)+'</h3>'+(a.meta?'<p class="meta">'+esc(a.meta)+'</p>':'')+'</div>'+
-      '<button type="button" class="hxp-x" aria-label="Close">&#215;</button></div>';
-    (a.groups||[]).forEach(function(g){
-      var items=(g.cards||[]).map(function(c){var st=plain(c.s);return '<li>'+esc(c.l||c.t)+(st?' <span>· '+esc(st)+'</span>':'')+'</li>'}).concat((g.chips||[]).map(function(ch){return '<li>'+esc(ch)+'</li>'}));
-      if(!items.length)return;
-      h+='<div class="grp"><b>'+esc(g.h)+'</b><ul>'+items.join('')+'</ul></div>';
-    });
-    h+='<a class="hxp-go" href="'+LIVE+esc(a.key)+'">Open the full page &#8594;</a></div>';
-    panel.innerHTML=h;panel.hidden=false;
-    panel.querySelector('.hxp-x').addEventListener('click',closeAll);
-    var r=panel.getBoundingClientRect();if(r.top>innerHeight*.85)panel.scrollIntoView({block:'nearest',behavior:RM?'auto':'smooth'});
+    panel.innerHTML='<div class="hxd"><div class="hxtop">'+htabsHTML()+'<button type="button" class="hxx" aria-label="Close">&#215;</button></div>'+
+      '<div class="hdetail">'+areaHeadHTML(a,i)+brandHTML(a)+groupsHTML(i)+'<div class="hback"><button type="button" class="chip" data-overview>&#8592; Back to the map</button></div></div></div>';
+    panel.hidden=false;
+    var r=panel.getBoundingClientRect();if(r.top>innerHeight*.8)panel.scrollIntoView({block:'start',behavior:RM?'auto':'smooth'});
   }
+  panel.addEventListener('click',function(e){
+    var t=e.target.closest('[data-htab]');if(t){var k=+t.getAttribute('data-htab');if(k!==sel)openV(k);return}
+    if(e.target.closest('.hxx,[data-overview]')){closeAll();stage.scrollIntoView({block:'nearest',behavior:RM?'auto':'smooth'})}
+  });
   function targetsF(){
     if(sel!==null){var near=nearOf(sel);T.forEach(function(v,i){v.tf=i===sel?1.04:(near.indexOf(i)>=0?.8:.4)});return}
     T.forEach(function(v){v.tf=.74});
