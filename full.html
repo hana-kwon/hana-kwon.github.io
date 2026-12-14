@@ -70,6 +70,9 @@ html:root[data-theme="dark"] #v-story{--roots:#FF8A8A}
 .hkb-who b{display:block;font-family:var(--gbmono);font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 .hkb-who b a{color:inherit;text-decoration:none}
 .hkb-who span{display:block;margin-top:4px;font-family:var(--gbmono);font-size:11px;letter-spacing:.1em;color:var(--soft)}
+.hkb-who b{position:relative}
+.hkb-who b::before{content:"";position:absolute;left:-21px;top:3.7px;width:10px;height:10px;background:color-mix(in srgb,var(--soft) 70%,transparent);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0C10.6 6.5 13.5 9.4 20 10 13.5 10.6 10.6 13.5 10 20 9.4 13.5 6.5 10.6 0 10 6.5 9.4 9.4 6.5 10 0z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0C10.6 6.5 13.5 9.4 20 10 13.5 10.6 10.6 13.5 10 20 9.4 13.5 6.5 10.6 0 10 6.5 9.4 9.4 6.5 10 0z'/%3E%3C/svg%3E") center/100% 100% no-repeat;rotate:90deg}
+@media (max-width:640px){.hkb-who b{padding-left:20px}.hkb-who b::before{left:1px}}
 .hkb-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 22px;align-items:center}
 .hkb-nav a,.hkb-nav button{font-family:var(--gbmono);font-size:12px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);text-decoration:none;background:none;border:0;padding:4px 0;cursor:pointer;line-height:1.45}
 .hkb-nav a:hover,.hkb-nav button:hover{color:var(--ink)}
@@ -116,7 +119,7 @@ html:root .mtab.on::before,html:root .mtab.on::after,html:root a.mtab:hover::bef
 /* page title sits at the bottom edge of the top band */
 html:root body #v-data,html:root body #v-story,html:root body #v-misc{padding-top:0!important}
 html:root body #v-data>.mhead,html:root body #v-story>.mhead,html:root body #v-misc>.mhead{position:relative!important;display:flow-root!important;padding-top:0!important}
-html:root body #v-data .mhead h2,html:root body #v-story .mhead h2,html:root body #v-misc #misc-h{position:absolute!important;left:0!important;bottom:calc(100% + 24px)!important;z-index:3!important;margin:0!important;padding:0!important;background:none!important}
+html:root body #v-data .mhead h2,html:root body #v-story .mhead h2,html:root body #v-misc #misc-h{position:absolute!important;left:4px!important;bottom:calc(100% + 24px)!important;z-index:3!important;margin:0!important;padding:0!important;background:none!important}
 html:root body #v-data .mhead .mtagline,html:root body #v-story .mhead .lsub,html:root body #v-misc #misc-intro{margin-top:40px!important}
 /* Beyond section icons: twinkling stars, a small pop when the heading is hovered */
 html:root #v-misc .bem{position:relative;overflow:visible;transition:transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .3s}
