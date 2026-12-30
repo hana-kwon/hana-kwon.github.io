@@ -636,7 +636,9 @@ section[aria-labelledby="rs4"] .ritem h3,section[aria-labelledby="rs5"] .ritem h
 .hxd .talks li:first-child::before{top:20px}
 .hxd .talks li:last-child::before{bottom:auto;height:20px}
 .hxd .talks li::after{content:"";position:absolute;left:84px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid color-mix(in srgb,var(--vc) 75%,var(--ink))}
-.hxd .talks li:first-child::after{background:color-mix(in srgb,var(--vc) 75%,var(--ink))}
+.hxd .talks li::after{transition:background .25s ease}
+@media (hover:hover){.hxd .talks li:hover::after{background:color-mix(in srgb,var(--vc) 75%,var(--ink))}}
+@media (prefers-reduced-motion:reduce){.hxd .talks li::after{transition:none}}
 .hxd .tkd{font:600 11.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);text-align:right;white-space:nowrap}
 .hxd .tkx{min-width:0;color:var(--ink)}
 .hxd .tkp{margin-left:10px;font-size:13.5px;color:var(--soft)}
